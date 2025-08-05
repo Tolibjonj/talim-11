@@ -1,0 +1,237 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.panel {
+  padding: 1.5rem;
+  background-color: #fff;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin: 1rem;
+}
+
+.chat-panel {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.chat-message {
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  border-radius: 0.5rem;
+  background-color: #f9fafb;
+}
+
+.chat-message.admin {
+  background-color: #fef3c7;
+}
+
+.chat-img, .chat-video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.profile-img {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.sticker-img {
+  width: 2rem;
+  height: 2rem;
+  margin-right: 0.25rem;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn.bg-blue-500 { background-color: #3b82f6; }
+.btn.bg-blue-500:hover { background-color: #2563eb; }
+.btn.bg-green-500 { background-color: #10b981; }
+.btn.bg-green-500:hover { background-color: #059669; }
+.btn.bg-red-500 { background-color: #ef4444; }
+.btn.bg-red-500:hover { background-color: #dc2626; }
+.btn.bg-purple-500 { background-color: #8b5cf6; }
+.btn.bg-purple-500:hover { background-color: #7c3aed; }
+.btn.bg-yellow-500 { background-color: #f59e0b; }
+.btn.bg-yellow-500:hover { background-color: #d97706; }
+.btn.bg-teal-500 { background-color: #14b8a6; }
+.btn.bg-teal-500:hover { background-color: #0d9488; }
+
+input, select, textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  color: #374151;
+}
+
+textarea {
+  resize: vertical;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #e5e7eb;
+  padding: 0.5rem;
+  text-align: left;
+}
+
+th {
+  background-color: #f3f4f6;
+  color: #374151;
+}
+
+tr:hover {
+  background-color: #f9fafb;
+}
+
+.menu-icon {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  background-color: #3b82f6;
+  border-radius: 0.375rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+.menu-icon i {
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+.menu-panel {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 250px;
+  height: 100%;
+  background: linear-gradient(135deg, #ffffff, #f1f5f9);
+  box-shadow: -2px 0 5px rgba(0, 0, 0, 0.2);
+  padding: 1.5rem;
+  transition: right 0.3s ease-in-out;
+  z-index: 999;
+}
+
+.menu-panel.open {
+  right: 0;
+}
+
+.menu-panel h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 1rem;
+}
+
+.menu-panel ul {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-panel li {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  color: #374151;
+  cursor: pointer;
+  border-radius: 0.25rem;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.menu-panel li:hover {
+  background-color: #e5e7eb;
+  transform: translateX(5px);
+}
+
+.menu-panel li i {
+  margin-right: 0.5rem;
+}
+
+.menu-panel select {
+  margin-left: 0.5rem;
+  padding: 0.25rem;
+  border-radius: 0.25rem;
+  background-color: #f3f4f6;
+  border: 1px solid #d1d5db;
+}
+
+.btn.recording {
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.correct-answer {
+  animation: flash-green 0.5s;
+}
+
+.incorrect-answer {
+  animation: flash-red 0.5s;
+}
+
+@keyframes flash-green {
+  0% { background-color: #10b981; }
+  100% { background-color: transparent; }
+}
+
+@keyframes flash-red {
+  0% { background-color: #ef4444; }
+  100% { background-color: transparent; }
+}
+
+.ad-block {
+  background-color: #fef3c7;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid #f59e0b;
+}
+
+@media (max-width: 768px) {
+  .panel {
+    margin: 0.5rem;
+    padding: 1rem;
+  }
+
+  .chat-panel {
+    max-width: 100%;
+  }
+
+  .menu-panel {
+    width: 200px;
+  }
+
+  .btn {
+    font-size: 0.75rem;
+    padding: 0.4rem 0.8rem;
+  }
+}
